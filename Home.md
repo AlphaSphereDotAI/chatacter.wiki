@@ -5,9 +5,9 @@ This is a graduation project for a 3-member team at [Cairo University](https://w
 * [Asmaa Ahmed]()
 
 ## Team Member
-* [Yousef Mohamed Abd El-Hay](https://github.com/Youssef-Mohammad)
-* [Mohamed Hisham Abdelzaher](https://github.com/MH0386)
-* [Abdelrahman Mostafa Mohamed](https://github.com/Eng-Abdelrahman-Mostafa-Mohamed)
+* [Yousef Mohamed Abd El-Hay](https://www.linkedin.com/in/yussef-mohamed-900b44161)
+* [Mohamed Hisham Abdelzaher](https://linkedin.com/in/MH0386)
+* [Abdelrahman Mostafa Mohamed](https://linkedin.com/in/abdelrahman-mostafa-mohamed)
 
 ## Contact Us
 * Email: [alpha-AI@googlegroups.com](mailto:alpha-AI@googlegroups.com)
