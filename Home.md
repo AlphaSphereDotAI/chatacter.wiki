@@ -1,4 +1,4 @@
-This is a graduation project for a 3-member team at Cairo University.
+This is a graduation project for a 3-member team at [Cairo University](https://www.linkedin.com/school/cairo-university).
 
 ## Supervisor
 * [Reda El-Khoribi](https://linkedin.com/in/reda-el-khoribi-aa338437)
