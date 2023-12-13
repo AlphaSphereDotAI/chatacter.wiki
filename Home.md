@@ -1,5 +1,3 @@
-# Graduation Project
-
 This is a graduation project for a 3-member team at Cairo University.
 
 
