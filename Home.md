@@ -1,14 +1,14 @@
 This is a graduation project for a 3-member team at Cairo University.
 
 
-## Team Member:
+## Team Member
 
 * [Yousef Mohamed Abd El-Hay](https://github.com/Youssef-Mohammad)
 * [Abdelrahman Mostafa Mohamed](https://github.com/Eng-Abdelrahman-Mostafa-Mohamed)
 * [Mohamed Hisham Abdelzaher](https://github.com/MH0386)
 
 
-## Contact Us:
+## Contact Us
 
 * Email: [alpha-AI@googlegroups.com](mailto:alpha-AI@googlegroups.com)
 * Website: [MH0386.github.io/graduation_project](https://mh0386.github.io/graduation_project)
